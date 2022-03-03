@@ -44,3 +44,5 @@ async function detect() {
   renderLoop();
 }
 ```
+
+Toen de barcode scanner werkte, ben ik aan de slag gegaan met de styling. 
