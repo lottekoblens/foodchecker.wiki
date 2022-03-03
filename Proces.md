@@ -47,5 +47,4 @@ async function detect() {
 
 Toen de barcode scanner werkte, ben ik aan de slag gegaan met de styling. 
 
-<img src="https://github.com/lottekoblens/foodchecker/blob/main/images/proces-styling.png" alt="styling" width="200"/>
-![Styling](https://github.com/lottekoblens/foodchecker/blob/main/images/proces-styling.png)
+<img src="https://github.com/lottekoblens/foodchecker/blob/main/images/proces-styling.png" alt="styling" width="300"/>
