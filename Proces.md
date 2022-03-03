@@ -49,6 +49,8 @@ Toen de barcode scanner werkte, ben ik aan de slag gegaan met de styling.
 
 <img src="https://github.com/lottekoblens/foodchecker/blob/main/images/proces-styling.png" alt="styling" width="300"/>
 
+En als laatste ben ik gaan werken aan verschillende states. De loading state heb ik toegepast wanneer de gebruiker drukt op 'Start scanning'. Het duurt dan even voordat de camera echt aangaat en daarom heb ik daar een icoon neergezet waaraan je ziet dat er nog geladen wordt.
+
 ## Week 3
 
 Week 3 draaide om het refactoren van je code. Ik heb daarom elke functie die iets doet in zijn eigen module gezet. Verder heb ik hashing toegevoegd aan de wep app. Als de gebruiker nu een product scant, dan komt de barcode van het gescande product in de url te staan. Op basis hiervan wordt de fetch uitgevoerd en wordt de informatie van het product aan de gebruiker getoond. 
