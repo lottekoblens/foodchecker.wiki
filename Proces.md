@@ -4,4 +4,43 @@ Deze week was een soort van introductie/ leer elkaar kennen week. We moesten hie
 
 ## Week 2
 
-In de tweede week zijn we aan de slag gegaan met de eindopdracht, een single page web app. Hierbij moesten we een user story kiezen, ik heb besloten mezelf wel uit te dagen door te kiezen voor de Healthy food checker. Deze user story heeft namelijk een barcode scanner nodig. Dit is iets wat ik nog nooit heb gedaan en dit zal dan ook wel een uitdaging worden voor mij. De barcode scanner is dan ook hetgeen waar ik in dit project met ben begonnen. Ik ben gaan onderzoeken hoe een barcode scanner werkt en heb deze werkend gekregen.
+In de tweede week zijn we aan de slag gegaan met de eindopdracht, een single page web app. Hierbij moesten we een user story kiezen, ik heb besloten mezelf wel uit te dagen door te kiezen voor de Healthy food checker. Deze user story heeft namelijk een barcode scanner nodig. Dit is iets wat ik nog nooit heb gedaan en dit zal dan ook wel een uitdaging worden voor mij. De barcode scanner is dan ook hetgeen waar ik in dit project met ben begonnen. Ik ben gaan onderzoeken hoe een barcode scanner werkt en heb deze werkend gekregen met onderstaande code.
+
+```js
+async function detect() {
+  const barcodeDetector = new BarcodeDetector();
+  const list = document.getElementById('barcode-list');
+  let itemsFound = [];
+  const mediaStream = await navigator.mediaDevices.getUserMedia({
+    video: { facingMode: 'environment' },
+  });
+
+  const video = document.createElement('video');
+  video.srcObject = mediaStream;
+  video.autoplay = true;
+
+  list.before(video);
+
+  function render() {
+    barcodeDetector
+      .detect(video)
+      .then((barcodes) => {
+        barcodes.forEach((barcode) => {
+          if (!itemsFound.includes(barcode.rawValue)) {
+            itemsFound.push(barcode.rawValue);
+            const li = document.createElement('li');
+            li.innerHTML = barcode.rawValue; // deze moet in de url van de fetch
+            list.appendChild(li);
+          }
+        });
+      })
+      .catch(console.error);
+  }
+
+  function renderLoop() {
+    requestAnimationFrame(renderLoop);
+    render();
+  }
+  renderLoop();
+}
+```
