@@ -57,7 +57,7 @@ Week 3 draaide om het refactoren van je code. Ik heb daarom elke functie die iet
 
 Ook heb ik deze week een Activity diagram gemaakt. Deze zie je hieronder.
 
-![Activity diagram v1]()
+![Activity diagram v1](https://github.com/lottekoblens/foodchecker/blob/main/images/activitydiagram.png)
 
 Naar aanleiding van het feedbackgesprek aan het eind van de week ben ik de Activity diagram gaan verbeteren. 
 
