@@ -54,3 +54,11 @@ En als laatste ben ik gaan werken aan verschillende states. De loading state heb
 ## Week 3
 
 Week 3 draaide om het refactoren van je code. Ik heb daarom elke functie die iets doet in zijn eigen module gezet. Verder heb ik hashing toegevoegd aan de wep app. Als de gebruiker nu een product scant, dan komt de barcode van het gescande product in de url te staan. Op basis hiervan wordt de fetch uitgevoerd en wordt de informatie van het product aan de gebruiker getoond. 
+
+Ook heb ik deze week een Activity diagram gemaakt. Deze zie je hieronder.
+
+![Activity diagram v1]()
+
+Naar aanleiding van het feedbackgesprek aan het eind van de week ben ik de Activity diagram gaan verbeteren. 
+
+![Activity diagram v2](https://github.com/lottekoblens/foodchecker/blob/main/images/activitydiagram-v2.png)
