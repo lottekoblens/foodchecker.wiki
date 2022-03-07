@@ -53,12 +53,14 @@ En als laatste ben ik gaan werken aan verschillende states. De loading state heb
 
 ## Week 3
 
-Week 3 draaide om het refactoren van je code. Ik heb daarom elke functie die iets doet in zijn eigen module gezet. Verder heb ik hashing toegevoegd aan de wep app. Als de gebruiker nu een product scant, dan komt de barcode van het gescande product in de url te staan. Op basis hiervan wordt de fetch uitgevoerd en wordt de informatie van het product aan de gebruiker getoond. 
+Week 3 draaide om het refactoren van je code. Ik heb daarom elke functie die iets doet in zijn eigen module gezet. Verder heb ik hashing toegevoegd aan de web app. Als de gebruiker nu een product scant, dan komt de barcode van het gescande product in de url te staan. Op basis hiervan wordt de fetch uitgevoerd en wordt de informatie van het product aan de gebruiker getoond. 
 
 Ook heb ik deze week een Activity diagram gemaakt. Deze zie je hieronder.
 
 ![Activity diagram v1](https://github.com/lottekoblens/foodchecker/blob/main/images/activitydiagram.png)
 
-Naar aanleiding van het feedbackgesprek aan het eind van de week ben ik de Activity diagram gaan verbeteren. 
+Naar aanleiding van het feedback gesprek aan het eind van de week ben ik de Activity diagram gaan verbeteren. 
 
 ![Activity diagram v2](https://github.com/lottekoblens/foodchecker/blob/main/images/activitydiagram-v2.png)
+
+Ik ben de error state gaan verbeteren, zoals ook in de activity diagram te zien is. In plaats van alleen te plaatsen 'Product not found' heb ik een popup gemaakt waarin de gebruiker nog zelf de barcode kan invullen en opnieuw kan gaan zoeken. 
