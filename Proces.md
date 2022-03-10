@@ -64,3 +64,7 @@ Naar aanleiding van het feedback gesprek aan het eind van de week ben ik de Acti
 ![Activity diagram v2](https://github.com/lottekoblens/foodchecker/blob/main/images/activitydiagram-v2.png)
 
 Ik ben de error state gaan verbeteren, zoals ook in de activity diagram te zien is. In plaats van alleen te plaatsen 'Product not found' heb ik een popup gemaakt waarin de gebruiker nog zelf de barcode kan invullen en opnieuw kan gaan zoeken. En ik geef daarbij de gebruiker ook de optie om opnieuw te gaan scanning. 
+
+Omdat ik nog wat veranderingen heb doorgevoerd, heb ik mijn activity diagram nog een keer gemaakt. Dit is de uiteindelijke versie:
+
+![Activity diagram](https://github.com/lottekoblens/foodchecker/blob/main/images/activitydiagram-final.png)
